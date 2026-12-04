@@ -9,8 +9,8 @@
 <!-- seo:end -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PAGINATITEL — Ecologisch tuinieren · Chaostuinieren</title>
-  <meta name="description" content="Ontdek hoe je een laag mulch op de juiste manier aanbrengt en onderhoudt.">
+  <title>Mulchen: wanneer, hoe dik en welke mulch? · Chaostuin</title>
+  <meta name="description" content="Wat is mulch en wanneer mulchen? Welke organische mulch gebruik je, hoe dik is de mulchlaag en hoe breng je ze aan? Praktisch en ecologisch, in stappen.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/main.css">
@@ -19,15 +19,24 @@
     .detail-figure { position:sticky; top:calc(var(--nav-height) + 1rem); }
     .detail-figure img { width:100%; border-radius:4px; box-shadow:0 8px 40px rgba(44,36,22,0.15); display:block; }
     .detail-figure figcaption { font-size:0.78rem; color:var(--sage); margin-top:0.75rem; line-height:1.5; text-align:center; font-style:italic; }
-    .detail-text h2 { font-family:'Playfair Display',serif; font-size:clamp(1.3rem,2vw,1.7rem); color:var(--moss); margin:2rem 0 0.6rem; padding-bottom:0.4rem; border-bottom:1px solid var(--fog); }
+    .detail-text h2 { font-family:'Playfair Display',serif; font-size:clamp(1.3rem,2vw,1.7rem); color:var(--moss); margin:2rem 0 0.6rem; padding-bottom:0.4rem; border-bottom:1px solid var(--fog); scroll-margin-top:calc(var(--nav-height) + 1rem); }
     .detail-text h2:first-child { margin-top:0; }
     .detail-text p { font-size:1rem; font-weight:300; line-height:1.85; color:#4a3f2f; margin-bottom:0.75rem; }
     .detail-text ul { list-style:none; padding:0; margin:0.5rem 0 1rem; display:flex; flex-direction:column; gap:0.5rem; }
     .detail-text ul li { font-size:1rem; font-weight:300; line-height:1.7; color:#4a3f2f; display:flex; gap:0.75rem; align-items:flex-start; }
     .detail-text ul li::before { content:'→'; color:var(--straw); font-weight:500; flex-shrink:0; margin-top:0.05rem; }
+    .detail-text ol { margin:0.5rem 0 1rem; padding-left:1.4rem; display:flex; flex-direction:column; gap:0.5rem; }
+    .detail-text ol li { font-size:1rem; font-weight:300; line-height:1.7; color:#4a3f2f; padding-left:0.3rem; }
+    .detail-text ol li::marker { color:var(--moss); font-weight:500; }
+    .detail-text p a, .detail-text li a { color:var(--moss); text-decoration:underline; text-underline-offset:3px; }
+    .detail-text .toc { background:var(--fog); border-radius:4px; padding:1rem 1.25rem; margin-bottom:1.5rem; }
+    .detail-text .toc p { margin:0 0 0.4rem; font-size:0.8rem; font-weight:500; letter-spacing:0.05em; text-transform:uppercase; color:var(--moss); }
+    .detail-text .toc ul { margin:0; gap:0.25rem; }
+    .detail-text .toc li { font-size:0.95rem; line-height:1.5; }
     .nuance-box { background:var(--fog); border-left:3px solid var(--straw); border-radius:2px; padding:1.25rem 1.5rem; margin-top:2rem; }
     .nuance-box .nuance-label { font-size:0.8rem; font-weight:500; letter-spacing:0.05em; text-transform:uppercase; color:var(--moss); margin-bottom:0.5rem; }
     .nuance-box p { margin:0; font-style:italic; color:#5a5040; }
+    .nuance-box p + p { margin-top:0.6rem; }
     @media (max-width:600px) { .detail-layout { grid-template-columns:1fr; padding:3rem 2rem 4rem; gap:2rem; } .detail-figure { position:static; } }
   </style>
 </head>
@@ -49,28 +58,80 @@
       <figcaption>Een mulchlaag beschermt de bodem, voedt het leven eronder en verteert langzaam tot nieuwe humus.</figcaption>
     </figure>
     <div class="detail-text">
-      <h2>Wat is het?</h2>
-      <p>Mulchen is je bodem bedekt houden met organisch materiaal.</p>
-      <h2>Belangrijkste voordelen</h2>
+
+      <div class="toc">
+        <p>Op deze pagina</p>
+        <ul>
+          <li><a href="#wat-is-mulchen">Wat is mulch en mulchen?</a></li>
+          <li><a href="#voordelen">Belangrijkste voordelen</a></li>
+          <li><a href="#wanneer">Wanneer mulchen?</a></li>
+          <li><a href="#soorten">Welke (organische) mulch?</a></li>
+          <li><a href="#hoe-dik">Hoe dik is een mulchlaag?</a></li>
+          <li><a href="#aanbrengen">Mulchlaag aanbrengen in 5 stappen</a></li>
+          <li><a href="#hoeveel">Hoeveel mulch heb je nodig?</a></li>
+        </ul>
+      </div>
+
+      <h2 id="wat-is-mulchen">Wat is mulch en wat is mulchen?</h2>
+      <p>Mulch is een laag organisch materiaal die je op de bodem legt: gras, bladeren, snoeisel, stro, rijpe compost. Mulchen is je bodem daarmee bedekt houden.</p>
+      <p>Zo doet de natuur het ook. In een bos ligt er altijd een laagje afgevallen blad en dood hout. De bodem is nooit kaal.</p>
+
+      <h2 id="voordelen">Belangrijkste voordelen</h2>
       <ul>
         <li>houdt vocht vast</li>
         <li>voedt bodemleven</li>
         <li>remt onkruidgroei</li>
+        <li>beschermt tegen uitdroging, regen en vorst</li>
         <li><a href="/aanpak/mulchvoordelen">bekijk alle voordelen én nadelen</a></li>
       </ul>
-      <h2>Hoe gebruik je het?</h2>
+
+      <h2 id="wanneer">Wanneer mulchen?</h2>
+      <p>In een chaostuin is het antwoord: het hele jaar door. Een kale bodem is het enige echte probleem. Toch zijn er momenten die extra goed werken:</p>
       <ul>
-        <li>zorg voortdurend voor een voorraadje</li>
-        <li>gooi niet op de composthoop wat als als mulch kan dienen</li>
-        <li>mulch overal, behalve waar je in volle grond zaait, daar neem je de mulch tijdelijk weg</li>
-        <li>gebruik gemengd, liefst gesnipperd plantaardig materiaal</li>
-        <li>leg een laag tot 10 cm</li>
-        <li>vul regelmatig bij, het ganse jaar rond</li>
-        <li>verstik je plantjes niet</li>
+        <li><strong>Voorjaar (april–mei):</strong> vul de mulchlaag aan zodra de bodem is opgewarmd. Je houdt het vocht vast voor de zomer.</li>
+        <li><strong>Zomer:</strong> vul de ganse zomer bij met gras, maaisel of bladmateriaal tegen uitdroging en onkruid.</li>
+        <li><strong>Herfst:</strong> Zorg voor een dikke mulchlaag in de herfst. Zo overwintert het bodemleven onder een warme deken.</li>
+        <li><strong>Winter:</strong> een bestaande laag laat je gewoon liggen. Dunne plekken vul je alsnog aan.</li>
       </ul>
+      <p>Zaai je in volle grond? Schuif de mulch dan tijdelijk opzij en leg ze terug zodra de plantjes er staan.</p>
+
+      <h2 id="soorten">Welke mulch gebruik je? Organische mulch op een rij</h2>
+      <p>Organische mulch verteert langzaam en voedt zo de bodem. Je hoeft er niets voor te kopen: veel vind je al in je tuin.</p>
+      <p>Het beste is een <em>mengsel</em>: nat en droog, fijn en grof. Dat blijft luchtig en verteert gelijkmatig. Net als in de composthoop (<a href="/aanpak/composteren">composteren</a>).</p>
+      <ul>
+        <li><strong>gras en maaisel:</strong></li>
+        <li><strong>afgevallen blad:</strong></li>
+        <li><strong>gesnipperd snoeihout en houtsnippers:</strong></li>
+        <li><strong>stro of hooi:</strong></li>
+        <li><strong>gemaaid of geknipt plantenmateriaal:</strong> laat het ter plaatse liggen ("chop and drop")</li>
+        <li><strong>compost:</strong> als dunne voedende laag onder een laag vers plantaardig materiaal</li>
+      </ul>
+
+      <h2 id="hoe-dik">Hoe dik is een mulchlaag?</h2>
+      <p>Hoe fijner het materiaal hoe dunner de laag mag zijn:</p>
+      <ul>
+        <li><strong>fijn materiaal</strong> (gras, compost): 2 à 3 cm per keer, in laagjes</li>
+        <li><strong>grover materiaal</strong> (blad, stro, snippers): 5 tot 10 cm</li>
+        <li>vul regelmatig bij, het ganse jaar rond: de laag verteert voortdurend</li>
+      </ul>
+
+      <h2 id="aanbrengen">Mulchlaag aanbrengen in 5 stappen</h2>
+      <ol>
+        <li>Verwijder het hardnekkigste onkruid met wortel. Ander onkruid knip of maai je af en laat je liggen.</li>
+        <li>Maak de bodem vochtig als hij kurkdroog is.</li>
+        <li>Verspreid je mengsel gelijkmatig, tot ongeveer 10 cm hoog.</li>
+        <li>Houd een handbreed ruimte rond stengels en stammetjes vrij. Zo verstik je je plantjes niet en blijft er geen vocht tegen de stam staan.</li>
+        <li>Vul bij wanneer de mulchlaag te dun wordt.</li>
+      </ol>
+      <p>Wil je weten waarom je de bodem liever niet omspit? Lees <a href="/bedenkingen/waarom_niet_spitten.html">waarom niet spitten</a>.</p>
+
+      <h2 id="hoeveel">Hoeveel mulch heb je nodig?</h2>
+      <p>Hangt af van de oppervlakte en de laagdikte. Met de <a href="/tools/mulchcalculator.html">mulchcalculator</a> reken je dat in een minuutje uit.</p>
+
       <div class="nuance-box">
         <p class="nuance-label">Nuance</p>
         <p>Gebruik geen mulch die aaneenkit, maar zorg voor een luchtige mengeling.</p>
+        <p>Gooi niet op de composthoop wat als mulch kan dienen, en zorg voortdurend voor een voorraadje, liefst gemengd en versnipperd.</p>
       </div>
     </div>
   </div>

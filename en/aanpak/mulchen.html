@@ -9,8 +9,8 @@
 <!-- seo:end -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mulching — Ecological Gardening · Chaostuinieren</title>
-  <meta name="description" content="Discover how to apply and maintain a layer of mulch the right way.">
+  <title>Mulching: when, how thick and which mulch? · Chaos Garden</title>
+  <meta name="description" content="What is mulch and when to mulch? Which organic mulch to use, how thick the layer should be and how to apply it. Practical, ecological, step by step.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../css/main.css">
@@ -19,15 +19,24 @@
     .detail-figure { position:sticky; top:calc(var(--nav-height) + 1rem); }
     .detail-figure img { width:100%; border-radius:4px; box-shadow:0 8px 40px rgba(44,36,22,0.15); display:block; }
     .detail-figure figcaption { font-size:0.78rem; color:var(--sage); margin-top:0.75rem; line-height:1.5; text-align:center; font-style:italic; }
-    .detail-text h2 { font-family:'Playfair Display',serif; font-size:clamp(1.3rem,2vw,1.7rem); color:var(--moss); margin:2rem 0 0.6rem; padding-bottom:0.4rem; border-bottom:1px solid var(--fog); }
+    .detail-text h2 { font-family:'Playfair Display',serif; font-size:clamp(1.3rem,2vw,1.7rem); color:var(--moss); margin:2rem 0 0.6rem; padding-bottom:0.4rem; border-bottom:1px solid var(--fog); scroll-margin-top:calc(var(--nav-height) + 1rem); }
     .detail-text h2:first-child { margin-top:0; }
     .detail-text p { font-size:1rem; font-weight:300; line-height:1.85; color:#4a3f2f; margin-bottom:0.75rem; }
     .detail-text ul { list-style:none; padding:0; margin:0.5rem 0 1rem; display:flex; flex-direction:column; gap:0.5rem; }
     .detail-text ul li { font-size:1rem; font-weight:300; line-height:1.7; color:#4a3f2f; display:flex; gap:0.75rem; align-items:flex-start; }
     .detail-text ul li::before { content:'→'; color:var(--straw); font-weight:500; flex-shrink:0; margin-top:0.05rem; }
+    .detail-text ol { margin:0.5rem 0 1rem; padding-left:1.4rem; display:flex; flex-direction:column; gap:0.5rem; }
+    .detail-text ol li { font-size:1rem; font-weight:300; line-height:1.7; color:#4a3f2f; padding-left:0.3rem; }
+    .detail-text ol li::marker { color:var(--moss); font-weight:500; }
+    .detail-text p a, .detail-text li a { color:var(--moss); text-decoration:underline; text-underline-offset:3px; }
+    .detail-text .toc { background:var(--fog); border-radius:4px; padding:1rem 1.25rem; margin-bottom:1.5rem; }
+    .detail-text .toc p { margin:0 0 0.4rem; font-size:0.8rem; font-weight:500; letter-spacing:0.05em; text-transform:uppercase; color:var(--moss); }
+    .detail-text .toc ul { margin:0; gap:0.25rem; }
+    .detail-text .toc li { font-size:0.95rem; line-height:1.5; }
     .nuance-box { background:var(--fog); border-left:3px solid var(--straw); border-radius:2px; padding:1.25rem 1.5rem; margin-top:2rem; }
     .nuance-box .nuance-label { font-size:0.8rem; font-weight:500; letter-spacing:0.05em; text-transform:uppercase; color:var(--moss); margin-bottom:0.5rem; }
     .nuance-box p { margin:0; font-style:italic; color:#5a5040; }
+    .nuance-box p + p { margin-top:0.6rem; }
     @media (max-width:600px) { .detail-layout { grid-template-columns:1fr; padding:3rem 2rem 4rem; gap:2rem; } .detail-figure { position:static; } }
   </style>
 </head>
@@ -38,45 +47,97 @@
 <header class="page-header" style="padding-top:calc(var(--nav-height) + 1.5rem);padding-bottom:2.5rem;">
   <div class="page-header-inner">
     <h1 class="page-title">Mulching</h1>
-    <p class="page-lead">Cover your soil the way nature would: continuously, mixed, and airy</p>
+    <p class="page-lead">Cover your soil the way nature would: continuously, mixed and airy</p>
   </div>
 </header>
 
 <main>
   <div class="detail-layout">
     <figure class="detail-figure">
-      <img src="/en/pictures/mulchen.png" alt="cross-section of soil covered with mulch">
-      <figcaption>A mulch layer protects the soil, feeds the life underneath, and slowly breaks down into new humus.</figcaption>
+      <img src="../../pictures/mulchen.png" alt="cross-section of soil covered with mulch">
+      <figcaption>A mulch layer protects the soil, feeds the life beneath it and slowly breaks down into new humus.</figcaption>
     </figure>
     <div class="detail-text">
-      <h2>What is it?</h2>
-      <p>Mulching means keeping your soil covered with organic material.</p>
-      <h2>Main benefits</h2>
+
+      <div class="toc">
+        <p>On this page</p>
+        <ul>
+          <li><a href="#wat-is-mulchen">What is mulch and mulching?</a></li>
+          <li><a href="#voordelen">Main benefits</a></li>
+          <li><a href="#wanneer">When to mulch</a></li>
+          <li><a href="#soorten">Which (organic) mulch?</a></li>
+          <li><a href="#hoe-dik">How thick should a mulch layer be?</a></li>
+          <li><a href="#aanbrengen">Applying mulch in 5 steps</a></li>
+          <li><a href="#hoeveel">How much mulch do you need?</a></li>
+        </ul>
+      </div>
+
+      <h2 id="wat-is-mulchen">What is mulch and what is mulching?</h2>
+      <p>Mulch is a layer of organic material that you spread over the soil: grass, leaves, prunings, straw, ripe compost. Mulching means keeping your soil covered with it.</p>
+      <p>This is how nature does it too. In a forest there is always a layer of fallen leaves and dead wood. The soil is never bare.</p>
+
+      <h2 id="voordelen">Main benefits</h2>
       <ul>
         <li>retains moisture</li>
         <li>feeds soil life</li>
-        <li>suppresses weed growth</li>
-        <li><a href="/en/aanpak/mulchvoordelen">view all pros and cons</a></li>
+        <li>suppresses weeds</li>
+        <li>protects against drying out, heavy rain and frost</li>
+        <li><a href="/en/aanpak/mulchvoordelen">see all benefits and drawbacks</a></li>
       </ul>
-      <h2>How do you use it?</h2>
+
+      <h2 id="wanneer">When to mulch</h2>
+      <p>In a chaos garden the answer is: all year round. Bare soil is the only real problem. Still, some moments work especially well:</p>
       <ul>
-        <li>always keep a stock on hand</li>
-        <li>don't put on the compost heap what can serve as mulch</li>
-        <li>mulch everywhere, except where you sow directly in the ground — there you temporarily remove the mulch</li>
-        <li>use a mix of plant material, preferably shredded</li>
-        <li>apply a layer up to 10 cm</li>
-        <li>top up regularly, all year round</li>
-        <li>don't smother your young plants</li>
+        <li><strong>Spring (April–May):</strong> top up the mulch layer once the soil has warmed up. It holds the moisture for the summer.</li>
+        <li><strong>Summer:</strong> keep adding grass, clippings or leaf material all summer against drying out and weeds.</li>
+        <li><strong>Autumn:</strong> build up a thick mulch layer in autumn. That way soil life overwinters under a warm blanket.</li>
+        <li><strong>Winter:</strong> simply leave an existing layer in place. Top up thin spots.</li>
       </ul>
+      <p>Sowing directly in the ground? Then push the mulch aside temporarily and put it back once the seedlings are up.</p>
+
+      <h2 id="soorten">Which mulch to use: organic mulch at a glance</h2>
+      <p>Organic mulch breaks down slowly and so feeds the soil. You don't have to buy anything: you'll find a lot of it in your own garden.</p>
+      <p>The best choice is a <em>mix</em>: wet and dry, fine and coarse. It stays airy and breaks down evenly. Just like in the compost heap (<a href="/en/aanpak/composteren">composting</a>).</p>
+      <ul>
+        <li><strong>grass and clippings:</strong></li>
+        <li><strong>fallen leaves:</strong></li>
+        <li><strong>chipped prunings and wood chips:</strong></li>
+        <li><strong>straw or hay:</strong></li>
+        <li><strong>cut or chopped plant material:</strong> leave it where it falls ("chop and drop")</li>
+        <li><strong>compost:</strong> as a thin nourishing layer under a layer of fresh plant material</li>
+      </ul>
+
+      <h2 id="hoe-dik">How thick should a mulch layer be?</h2>
+      <p>The finer the material, the thinner the layer can be:</p>
+      <ul>
+        <li><strong>fine material</strong> (grass, compost): 2 to 3 cm at a time, in layers</li>
+        <li><strong>coarser material</strong> (leaves, straw, chips): 5 to 10 cm</li>
+        <li>top up regularly, all year round: the layer keeps breaking down</li>
+      </ul>
+
+      <h2 id="aanbrengen">Applying mulch in 5 steps</h2>
+      <ol>
+        <li>Remove the most persistent weeds, roots and all. Cut or mow other weeds and leave them where they lie.</li>
+        <li>Moisten the soil if it is bone dry.</li>
+        <li>Spread your mix evenly, to a height of about 10 cm.</li>
+        <li>Keep a hand's width clear around stems and trunks. That way you don't smother your plants and no moisture stays trapped against the stem.</li>
+        <li>Top up when the mulch layer gets too thin.</li>
+      </ol>
+      <p>Wondering why it's better not to dig the soil over? Read <a href="/en/bedenkingen/waarom_niet_spitten.html">why not to dig</a>.</p>
+
+      <h2 id="hoeveel">How much mulch do you need?</h2>
+      <p>It depends on the area and the layer thickness. The <a href="/en/tools/mulchcalculator.html">mulch calculator</a> works it out in a minute.</p>
+
       <div class="nuance-box">
         <p class="nuance-label">Nuance</p>
-        <p>Don't use mulch that mats together — keep the mixture airy.</p>
+        <p>Don't use mulch that cakes together; aim for an airy mix.</p>
+        <p>Don't throw on the compost heap what can serve as mulch, and always keep a stock at hand, preferably mixed and shredded.</p>
       </div>
     </div>
   </div>
   <nav class="page-nav" style="max-width:1100px;margin:0 auto;padding:0 4rem 4rem;">
     <a href="/en/aanpak/indeling" class="page-nav-prev">← layout</a>
-    <a href="../#themas" class="page-nav-up">↑ Choose your approach</a>
+    <a href="../index.html#themas" class="page-nav-up">↑ Choose your approach</a>
     <a href="/en/aanpak/composteren" class="page-nav-next">composting →</a>
   </nav>
 </main>
