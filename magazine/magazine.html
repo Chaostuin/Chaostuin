@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+
+<html data-root="../" lang="nl">
+<head>
+<link rel="canonical" href="https://chaostuin.be/magazine/magazine.html" />
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chaostuin Magazine — Ecologisch tuinieren · Chaostuinieren</title>
+<meta content="Chaostuin Magazine: lees- en kijkvoer over chaostuinieren, met tips, weetjes en verhalen uit de tuin." name="description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;family=DM+Sans:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="../css/main.css" rel="stylesheet"/>
+<style>
+    .magazine-wrap {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 3rem 2rem 4rem;
+    }
+
+    .nummer-kaart {
+      display: flex;
+      gap: 1.5rem;
+      padding: 1.5rem 0;
+      border-top: 1px solid var(--fog);
+      border-bottom: 1px solid var(--fog);
+      margin-bottom: -1px;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    @media (hover: hover) {
+      a.nummer-kaart:hover { background: var(--fog); }
+    }
+
+    .nummer-beeld {
+      width: 150px;
+      aspect-ratio: 3 / 4;
+      flex-shrink: 0;
+      background: var(--fog);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.5rem;
+      overflow: hidden;
+    }
+
+    .nummer-beeld img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .nummer-datum {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #7a6a50;
+      margin-bottom: 0.4rem;
+    }
+
+    .nummer-titel {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.35rem;
+      color: var(--moss);
+      line-height: 1.35;
+      margin-bottom: 0.5rem;
+    }
+
+    .nummer-intro {
+      font-size: 0.92rem;
+      font-weight: 300;
+      color: #7a6a50;
+      line-height: 1.6;
+      margin-bottom: 0.8rem;
+    }
+
+    .nummer-lees {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--moss);
+    }
+
+    .magazine-contact {
+      margin-top: 3rem;
+      text-align: center;
+      font-size: 0.92rem;
+      line-height: 1.7;
+    }
+
+    .magazine-contact a { color: var(--moss); }
+
+    @media (max-width: 500px) {
+      .nummer-kaart { flex-direction: column; }
+      .nummer-beeld { width: 100%; aspect-ratio: 4 / 3; }
+    }
+  </style>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+<div style="height:var(--nav-height);"></div>
+<header class="page-header" style="padding-bottom:2.5rem;">
+<div class="page-header-inner">
+<h1 class="page-title">Chaostuin Magazine</h1>
+<p class="page-lead">Lees- en kijkvoer voor wie graag tuiniert met een beetje chaos. Voor oude rotten om de kennis op te frissen, voor beginners om nieuwsgierig te worden.</p>
+</div>
+</header>
+<main>
+<div class="magazine-wrap">
+
+<!--
+  NIEUW NUMMER TOEVOEGEN: kopieer een heel blok van BEGIN tot EINDE
+  en plak het hier, boven het vorige (nieuwste bovenaan).
+
+  AFBEELDING: vervang het emoji-teken in "nummer-beeld" door
+  <img src="../pictures/magazine1.jpg" alt="korte beschrijving van de foto"/>
+
+  LINK ACTIVEREN (zodra /magazine/nummer-1.html online staat):
+  1. verander   <div class="nummer-kaart">   in   <a class="nummer-kaart" href="/magazine/nummer-1">
+  2. verander de afsluitende </div> van de kaart (vlak boven EINDE) in </a>
+  3. verander "Verschijnt binnenkort" in "Lees dit nummer →"
+-->
+
+<!-- BEGIN nummer 1 -->
+<a class="nummer-kaart" href="/magazine/nummer1.pdf">
+  <div class="nummer-beeld"> <img src="../pictures/nummer1.jpg" alt=""/></div>
+  <div>
+    <div class="nummer-datum">Nummer 1 · 4 januari 2027</div>
+    <div class="nummer-titel">Niets te doen? Kijk eens goed</div>
+    <div class="nummer-intro">Bedden, stroken, vakken of volle chaos? En verder: leven onder de mulch, winterkost uit de tuin en een opvallend stille voedertafel.</div>
+    <div class="nummer-lees">Verschijnt binnenkort</div>
+  </div>
+</a>
+<!-- EINDE nummer 1 -->
+
+<p class="magazine-contact">Vragen of een waarneming uit je eigen tuin?<br/>
+Mail naar <a href="mailto:info@chaostuin.be">info@chaostuin.be</a> of volg ons op Instagram <a href="https://www.instagram.com/chaostuin" target="_blank" rel="noopener">@chaostuin</a>.</p>
+
+</div>
+<nav class="page-nav" style="max-width:700px;margin:0 auto;padding:0 2rem 4rem;">
+<a class="page-nav-up" href="../#extra">↑ Extra</a>
+</nav>
+</main>
+<div id="footer-placeholder"></div>
+<script src="/components/includes.js"></script>
+</body>
+</html>
